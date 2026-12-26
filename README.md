@@ -4,6 +4,24 @@ Free plugin for DaVinci Resolve Studio. Drop it on a clip on the Edit page, and 
 
 **[Download BRIX Metadata for Sony 0.2 for Mac](https://github.com/SirBrixian/brix-metadata-download/releases/download/v0.2/BRIX_Metadata_for_Sony_v0.2_MAC.dmg)** (379 KB)
 
+## Why you need it
+
+You are in the edit and need to know how a clip was shot. What was the white balance? Was it 800 or 12800 ISO? Which lens?
+
+Sony cameras write it all in the file. DaVinci Resolve only shows some of it, and for many MP4 clips it shows none of it. So you end up guessing, or opening another program to look it up.
+
+BRIX Metadata for Sony is a small helper for that. Drop it on the clip, and the camera's own settings are in the Inspector, right where you work. It reads the original file, so nothing you do in color changes the numbers.
+
+| | Resolve on its own | With the plugin |
+|---|---|---|
+| MP4 from FX3, A7 V and A9 III | No white balance, ISO, lens or shutter | White balance, ISO, EI, focal length, iris and shutter. Lens if the camera wrote it |
+| FX6 (MXF) | White balance, ISO, lens and shutter. No EI or focal length. Iris as a code, such as F53343 | All of it in one place, iris as f/2.8 |
+| FX5 (X-OCN) | White balance, ISO, lens and shutter. No EI or focal length. Iris as a code, such as F45151 | All of it in one place, iris as f/5.6 |
+
+It is a small tool, and it does one thing. If the camera did not write a value, it says "Not in file". It never guesses.
+
+Compared with the Metadata panel in DaVinci Resolve Studio 21.2.2, on our own test clips.
+
 ## What it shows
 
 Camera, white balance in kelvin, tint, ISO, Exposure Index, lens, focal length, iris, shutter and gamma.
