@@ -2,7 +2,7 @@
 
 Free plugin for DaVinci Resolve Studio. Drop it on a clip on the Edit page, and the Inspector shows the settings the Sony camera wrote in the file.
 
-**[Download BRIX Metadata for Sony 0.2 for Mac](https://github.com/SirBrixian/brix-metadata-download/releases/download/v0.2/BRIX_Metadata_for_Sony_v0.2_MAC.dmg)** (379 KB)
+**[Download BRIX Metadata for Sony 0.3 for Mac](https://github.com/SirBrixian/brix-metadata-download/releases/download/v0.3/BRIX_Metadata_for_Sony_v0.3_MAC.dmg)**
 
 ## Why you need it
 
@@ -26,13 +26,13 @@ Compared with the clip metadata in DaVinci Resolve Studio 21.2.2, on our own tes
 
 Camera, white balance in kelvin, tint, ISO, Exposure Index, lens, focal length, iris, shutter and gamma.
 
-The values come from the original file, not from the picture after color. If the camera did not write a value, the plugin says "Not in file". It never guesses. The values are read from the first picture of the clip, so a zoom or an iris change later in the clip is not shown.
+The values come from the original file, not from the picture after color. If the camera did not write a value, the plugin says "Not in file". It never guesses. If a file has no Sony XML inside, camera, lens or gamma can say "Not read". The values are read from the first picture of the clip, so a zoom or an iris change later in the clip is not shown.
 
-There is also a small Temp and Tint trim that starts from the camera's own white balance. It is off at 0. For RAW clips, make big changes in Camera Raw.
+There is also a small Temp and Tint trim that starts from the camera's own white balance. Both start at 0, and then the picture is not touched. Canon and other brands are not read. The plugin expects the timeline to be DaVinci Wide Gamut Intermediate. If yours is not, choose the right color space under Input. For RAW clips, make big changes in Camera Raw.
 
 ## What you need
 
-- A Mac with Apple silicon and macOS 12 or later
+- A Mac with Apple silicon. Tested on macOS 15
 - DaVinci Resolve Studio. Tested in version 21
 
 ## Tested cameras
@@ -46,17 +46,17 @@ There is also a small Temp and Tint trim that starts from the camera's own white
 | A9 III | XAVC (MP4) | In Resolve |
 | FX30, ZV-E1 | XAVC (MP4) | File reading only, not in Resolve |
 
-FX5 in XAVC is not tested yet. Proxies are not tested yet. A compound clip has no camera file of its own, so put the plugin on the clip inside it.
+FX5 in XAVC is not tested yet. Proxies are only lightly tested. A compound clip has no camera file of its own, so put the plugin on the clip inside it.
 
 ## Install
 
 1. Save your project and quit Resolve.
 2. Open the dmg and double-click the installer.
-3. If your Mac blocks it, click Done. Then open System Settings, Privacy & Security, scroll down and click Open Anyway. This happens because the plugin is not notarized by Apple.
+3. If your Mac blocks it, click Done. Then open System Settings, Privacy & Security, scroll down, click Open Anyway and enter your Mac password. The button is only there for about an hour after you tried. This happens because the plugin is not notarized by Apple.
 4. Open Resolve. On the Edit page, choose Effects, Open FX, BRIX, and drag BRIX Metadata for Sony onto a clip.
 
-To uninstall, quit Resolve and delete `/Library/OFX/Plugins/BRIX_Metadata_for_Sony.ofx.bundle`.
+To uninstall, quit Resolve and delete `/Library/OFX/Plugins/BRIX_Metadata_for_Sony.ofx.bundle`. Your Mac asks for your password.
 
 ---
 
-This repository only holds the download. Made by [Brix Visual Studio](https://brixvisual.dk). Not affiliated with or endorsed by Sony.
+Built with the OpenFX headers. Their license is inside the plugin and in [OpenFX_LICENSE.md](OpenFX_LICENSE.md). This repository only holds the download. Made by [Brix Visual Studio](https://brixvisual.dk). Not affiliated with or endorsed by Sony.
