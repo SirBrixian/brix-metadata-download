@@ -8,7 +8,7 @@ Free plugin for DaVinci Resolve Studio. Drop it on a clip on the Edit page, and 
 
 You are in the edit and need to know how a clip was shot. What was the white balance? Was it 800 or 12800 ISO? Which lens?
 
-Sony cameras write it all in the file. DaVinci Resolve only shows some of it, and for many MP4 clips it shows none of it. So you end up guessing, or opening another program to look it up.
+The camera wrote most of it in the file. DaVinci Resolve only shows some of it, and for many MP4 clips it shows none of it. So you end up guessing, or opening another program to look it up.
 
 BRIX Metadata for Sony is a small helper for that. Drop it on the clip, and the camera's own settings are in the Inspector, right where you work. It reads the original file, so nothing you do in color changes the numbers.
 
@@ -20,7 +20,7 @@ BRIX Metadata for Sony is a small helper for that. Drop it on the clip, and the 
 
 It is a small tool, and it does one thing. If the camera did not write a value, it says "Not in file". It never guesses.
 
-Compared with the Metadata panel in DaVinci Resolve Studio 21.2.2, on our own test clips.
+Compared with the clip metadata in DaVinci Resolve Studio 21.2.2, on our own test clips.
 
 ## What it shows
 
